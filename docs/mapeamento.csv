@@ -1,0 +1,8 @@
+variavel_codesys,caminho_no_projeto,nodeid_confirmado,atributo_wegnology,tipo_codesys,tipo_wegnology,unidade,observacao
+corrente,Application.PLC_PRG.corrente,PENDENTE,corrente,REAL,Number,A,Confirmado no editor; valor inicial 3.75 não é leitura online
+vibracao,Application.PLC_PRG.vibracao,PENDENTE,vibracao,REAL,Number,mm/s,Confirmado no editor; valor inicial 1.45 não é leitura online
+rotacao,Application.PLC_PRG.rotacao,PENDENTE,rotacao,INT,Number,RPM,Confirmado no editor; valor inicial 3480 não é leitura online
+temperatura,Application.PLC_PRG.temperatura,PENDENTE,temperatura,REAL,Number,°C,Confirmado no editor; valor inicial 52.5 não é leitura online
+estado,Application.PLC_PRG.estado,PENDENTE,estado,INT,Number,PENDENTE,Código 1/3/5/7/9; não tratar como nível percentual
+pressao,Application.PLC_PRG.pressao,PENDENTE,pressao,REAL,Number,bar,Confirmado no comentário do editor
+vazao,Application.PLC_PRG.vazao,PENDENTE,vazao,REAL,Number,PENDENTE,Comentário L sem unidade de tempo; confirmar L/s ou L/min ou volume

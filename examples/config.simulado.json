@@ -1,0 +1,13 @@
+{
+  "report": {
+    "name": "CX-TESTE-01 — demonstração",
+    "level_attribute": "nivel_pct",
+    "pump_attribute": "bomba_ligada",
+    "level_unit": "%",
+    "level_min": 0,
+    "level_max": 100,
+    "critical_limit": 20,
+    "illustrative": true,
+    "max_gap_seconds": 600
+  }
+}

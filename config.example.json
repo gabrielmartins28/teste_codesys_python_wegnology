@@ -1,0 +1,32 @@
+{
+  "opcua": {
+    "endpoint": "opc.tcp://localhost:4840",
+    "application_uri": "urn:thaf:python:collector",
+    "security": "Basic256Sha256",
+    "mode": "SignAndEncrypt",
+    "certificate": "certs/client.der",
+    "private_key": "certs/client.pem",
+    "server_certificate": "certs/server.der",
+    "username_env": "OPCUA_USERNAME",
+    "password_env": "OPCUA_PASSWORD",
+    "namespace_uri": "PENDENTE_DESCOBERTA_REAL"
+  },
+  "wegnology": {
+    "application_id": "APPLICATION_ID_FICTICIO",
+    "device_id": "DEVICE_ID_FICTICIO",
+    "token_env": "WEGNOLOGY_TOKEN"
+  },
+  "interval_seconds": 30,
+  "timeout_seconds": 10,
+  "variables": [],
+  "report": {
+    "name": "Reservatório THAF",
+    "level_attribute": "nivel_pct",
+    "pump_attribute": "bomba_ligada",
+    "level_unit": "%",
+    "level_min": 0,
+    "level_max": 100,
+    "critical_limit": null,
+    "max_gap_seconds": 600
+  }
+}

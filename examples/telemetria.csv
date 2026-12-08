@@ -1,0 +1,6 @@
+ID,Timestamp,nivel_pct,bomba_ligada,origem
+CX-TESTE-01,1796731200000,45,0,simulado
+CX-TESTE-01,1796731500000,26,0,simulado
+CX-TESTE-01,1796731800000,18,1,simulado
+CX-TESTE-01,1796732100000,22,1,simulado
+CX-TESTE-01,1796732400000,35,0,simulado
